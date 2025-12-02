@@ -1,0 +1,366 @@
+
+
+/*Estilos base */
+body{
+    background-color: white;
+    margin: 110px 0 0 0;
+}
+
+img {
+    max-width: 100%;
+}
+h2 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 40px;
+    text-align: center;
+    color:#ba36d4 ;
+    margin-bottom: 50px;
+}
+
+h3 {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 25px;
+    text-align: center;
+    color: black;
+    margin-bottom: 50px;
+
+}
+@media (max-width:768px) {
+    h2 {
+        font-size: 30px;   
+    }
+    h3 {
+        font-size: 15px;
+    }
+}
+/*Clases comunes*/
+/*Header*/
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: white;
+    height: 110px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header nav {
+    padding-right: 20px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+header nav ul li {
+    margin-left: 20px;
+}
+header nav ul li a {
+    text-decoration: none;
+}
+header nav ul li a:hover {
+    color: #ba36d4;
+    text-decoration: underline;
+}
+header .logo {
+    width: 100px;
+    padding-top: 5px;
+}
+header button {
+    display: none;
+}
+@media (max-width: 768px) {
+    header nav {
+        background-color: white;
+        position:absolute;
+        left: 0;
+        top: 110px;
+        width: 100%;
+    
+    }
+    header.nav.oculto {
+    display: none;
+}
+    header nav ul {
+        flex-direction: column;
+    }
+    header nav ul li {
+        text-align: right;
+        margin-bottom: 30px;
+        padding-right: 30px;
+        
+    }
+    header button {
+        background-color: transparent;
+        border: 0;
+        display: block;
+    }
+    header button i {
+        font-size: 30px;
+    }
+    
+}
+/*Presentacion*/
+#presentacion {
+    background-image: url("img/fondoPresentacion5.png");
+    height: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:bottom;
+    position: relative;
+    display: flex;
+
+
+}
+#presentacion .cuadrado {
+    height: 100%;
+    width: 100%;
+    background-color: blueviolet;
+    position: absolute;
+    opacity: 0.1;
+}
+#presentacion h1 {
+    color: white;
+    text-align:left;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size:  45px;
+    position: relative;
+    margin-left: 25px;
+}
+#presentacion p {
+    color: white;
+    text-align: left;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 20px;
+    position: relative;
+    margin-left: 25px;
+}
+@media (max-width:768px) {
+    #presentacion h1 {
+        font-size: 35px;
+    }
+    #presentacion p {
+        font-size:15px;
+    }
+}
+
+/*Quienes somos*/
+
+#quienesomos {
+    background-color: #f0e6f3;
+    margin: 0;
+    padding: 20px 0 ;
+    
+}
+#quienesomos p {
+    text-align:center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+/*Catalogo*/
+#catalogo {
+    
+    background-color: #f3d9fa;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:bottom;
+    margin: 0;
+    padding: 20px 0;
+    
+}
+
+#catalogo nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+#catalogo nav ul li {
+    margin-right: 30px;
+}
+#catalogo nav ul li a {
+    text-decoration: none;
+}
+#catalogo nav ul li a:hover {
+    color: #ba36d4;
+    text-decoration: underline;
+}
+#catalogo button {
+    display: none;
+}
+@media (max-width: 768px) {
+    #catalogo nav {
+        background-color: white;
+        position:absolute;
+        left: 0;
+        top: 110px;
+        width: 100%;
+        display: none;
+    }
+    #catalogo nav ul{
+        flex-direction: column;
+    }
+    #catalogo nav ul li {
+        text-align: right;
+        margin-bottom: 30px;
+        padding-right: 30px;
+        
+    }
+    #catalogo button {
+        background-color: transparent;
+        border: 0;
+        display: block;
+    }
+    #catalogo button i {
+        font-size: 30px;
+    }
+    
+}
+/*No logré que funcionara
+@media (max-width: 547px) {
+    #agendas .contenedor-catalogo,
+    #emprendimientos .contenedor-catalogo,
+    #eventos .contenedor-catalogo {
+        display: block;
+    }
+    #agendas .contenedor-catalogo div,
+    #emprendimientos .contenedor-catalogo div,
+    #eventos .contenedor-catalogo div {
+        width: 100%;
+    }
+}*/
+/*Catalogo agenda*/
+#agendas .contenedor-catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+#agendas .contenedor-catalogo div {
+    width: 19%;
+    padding: 0 32px;
+}
+#agendas .contenedor-catalogo div img {
+    border-radius: 10px;
+
+}
+
+#agendas .contenedor-catalogo div h4,
+#agendas .contenedor-catalogo div p {
+    text-align:center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 5px;
+    font-size: 14px;
+}
+#agendas .contenedor-catalogo div p {
+    padding-block-end: 40px;
+}
+/*Catalogo emprendimiento */
+#emprendimientos .contenedor-catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+#emprendimientos .contenedor-catalogo div {
+    width: 19%;
+    padding: 0 32px;
+}
+#emprendimientos .contenedor-catalogo div img {
+    border-radius: 10px;
+
+}
+
+#emprendimientos .contenedor-catalogo div h4,
+#emprendimientos .contenedor-catalogo div p {
+    text-align:center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 5px;
+    font-size: 14px;
+}
+#emprendimientos .contenedor-catalogo div p {
+    padding-block-end: 40px;
+}
+/*Catalogo eventos*/
+#eventos .contenedor-catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+#eventos .contenedor-catalogo div {
+    width: 19%;
+    padding: 0 32px;
+}
+#eventos .contenedor-catalogo div img {
+    border-radius: 10px;
+
+}
+
+#eventos .contenedor-catalogo div h4,
+#eventos .contenedor-catalogo div p {
+    text-align:center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 5px;
+    font-size: 14px;
+}
+#eventos .contenedor-catalogo div p {
+    padding-block-end: 40px;
+}
+@media (max-width:768px){
+   #agendas .contenedor-catalogo div h4,
+   #agendas .contenedor-catalogo div p,
+   #emprendimientos .contenedor-catalogo div h4,
+   #emprendimientos .contenedor-catalogo div p,
+   #eventos .contenedor-catalogo div h4,
+   #eventos .contenedor-catalogo div p{
+    font-size:7px;
+   }
+
+}
+
+
+/*Contactos*/
+
+footer {
+    display: flex;
+    padding: 30px 50px;
+    align-items: center;
+    justify-content: space-between;
+}
+footer .social ul {
+    display: flex;
+    list-style: none;
+}
+footer .social ul i{
+    font-size: 25px;
+    color: #ba36d4;
+}
+footer .social ul a:hover i{
+    opacity: .5;
+}
+footer p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: right;
+}
+footer .mail {
+    color: #ba36d4;
+}
+
+@media (max-width: 768px) {
+    footer {
+        display: block;
+    }
+    footer .social ul {
+        padding-left: 0;
+    }
+    footer p {
+        text-align: left;
+    }
+}
